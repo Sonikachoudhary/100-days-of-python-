@@ -8,13 +8,13 @@ else:
     marks = int(input("Enter your Marks: "))
 
     if marks >= 90:
-        print("Grade A")
+        print("Grade A++")
     elif marks >= 75:
-        print("Grade B")
+        print("Grade A+")
     elif marks >= 60:
-        print("Grade C")
+        print("Grade A")
     else:
-        print("Grade D")
+        print("Grade A-")
 number = int(input("Enter a Number: "))
 
 if number > 0:
